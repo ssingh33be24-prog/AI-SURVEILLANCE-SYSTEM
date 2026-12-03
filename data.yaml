@@ -1,0 +1,12 @@
+train: final_dataset/train/images
+val: final_dataset/valid/images
+test: final_dataset/test/images
+
+nc: 1
+names: ['violence']
+roboflow:
+  workspace: computer-vision-ueifa
+  project: violence-detection-qpl0d
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/computer-vision-ueifa/violence-detection-qpl0d/dataset/1
