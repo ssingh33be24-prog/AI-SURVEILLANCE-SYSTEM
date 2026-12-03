@@ -132,7 +132,7 @@ mAP50: 0.38
 
 ## Author
 
-Surya
+Surya & Sahil
 
 ---
 
