@@ -66,7 +66,7 @@ AI-Surveillance-System/
 
 1. Clone the repository:
 
-git clone https://github.com/Sahilpreet682/AI-Surveillance-System.git  
+git clone https://github.com/ssingh33be24-prog/AI-SURVEILLANCE-SYSTEM.git 
 cd AI-Surveillance-System
 
 2. Create a virtual environment:
